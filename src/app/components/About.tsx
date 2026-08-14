@@ -19,8 +19,8 @@ export default function About() {
     },
     {
       icon: <Heart size={32} />,
-      title: 'Trabalho em Equipe',
-      description: 'Colaboração é a chave para projetos incríveis',
+      title: 'Qualidade & Testes',
+      description: 'Código confiável com testes automatizados (Cypress, Jest)',
       color: 'from-red-500 to-orange-500'
     },
     {

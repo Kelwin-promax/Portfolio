@@ -7,7 +7,7 @@ export default function TechStack() {
       title: 'Front-End',
       icon: <Code2 size={40} />,
       color: 'from-[#00b4d8] to-[#0096c7]',
-      techs: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Sass', 'Tailwind', 'Bootstrap']
+      techs: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Sass', 'Tailwind', 'Bootstrap', 'Testing (Cypress)']
     },
     {
       title: 'Back-End',
@@ -25,7 +25,7 @@ export default function TechStack() {
       title: 'Tools & DevOps',
       icon: <Terminal size={40} />,
       color: 'from-green-500 to-emerald-500',
-      techs: ['Git', 'VSCode', 'Docker', 'Linux', 'Vite', 'Postman']
+      techs: ['Git', 'VSCode', 'Docker', 'Linux', 'Vite', 'Postman', 'Cypress']
     }
   ];
 
@@ -270,6 +270,7 @@ export default function TechStack() {
               { name: 'Tailwind', level: 92, color: '#38B2AC' },
               { name: 'Node.js', level: 85, color: '#68A063' },
               { name: 'MongoDB', level: 80, color: '#47A248' },
+              { name: 'Cypress', level: 85, color: '#17B6BE' },
               { name: 'Figma', level: 88, color: '#F24E1E' }
             ].map((tech, index) => (
               <motion.div
