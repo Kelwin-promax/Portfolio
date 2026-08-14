@@ -10,6 +10,12 @@ export default function Goals() {
       color: 'from-blue-500 to-cyan-500'
     },
     {
+      goal: 'Dominar testes E2E com Cypress',
+      progress: 80,
+      completed: false,
+      color: 'from-teal-500 to-cyan-500'
+    },
+    {
       goal: 'Contribuir para 5 grandes projetos Open Source',
       progress: 40,
       completed: false,
