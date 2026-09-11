@@ -4,6 +4,16 @@ import { ExternalLink, Github, Rocket, Zap, Star, Code2 } from 'lucide-react';
 export default function Projects() {
   const projects = [
     {
+      title: 'Site-Dentista',
+      description: 'Plataforma mobile que conecta profissionais da limpeza (diaristas) a clientes que buscam serviços rápidos, confiáveis e seguros. Dois fluxos integrados: cliente e profissional, desde orçamento até pagamento.',
+      tech: ['React', 'React Native', 'Node.js', 'JavaScript', 'python'],
+      status: 'Em Desenvolvimento',
+      featured: true,
+      color: 'from-emerald-500 to-teal-500',
+      live: 'https://site-dentista-ibhw.vercel.app/',
+      github: 'https://github.com/Kelwin-promax/SiteDentista.git'
+    },
+    {
       title: 'Clean',
       description: 'Plataforma mobile que conecta profissionais da limpeza (diaristas) a clientes que buscam serviços rápidos, confiáveis e seguros. Dois fluxos integrados: cliente e profissional, desde orçamento até pagamento.',
       tech: ['React', 'React Native', 'Node.js', 'TypeScript', 'Tailwind'],
@@ -30,7 +40,7 @@ export default function Projects() {
       status: 'Em Desenvolvimento',
       featured: false,
       color: 'from-orange-500 to-amber-500',
-      live: 'https://github.com/Kelwin-promax/EscortInRoad.git',
+      live: 'https://escort-in-road-ojbu.vercel.app/',
       github: 'https://github.com/Kelwin-promax/EscortInRoad.git'
     },
     {
