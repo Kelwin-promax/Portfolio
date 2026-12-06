@@ -7,25 +7,25 @@ export default function TechStack() {
       title: 'Front-End',
       icon: <Code2 size={40} />,
       color: 'from-[#00b4d8] to-[#0096c7]',
-      techs: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Sass', 'Tailwind', 'Bootstrap', 'Testing (Cypress)']
+      techs: ['React', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'Sass', 'Tailwind', 'Bootstrap', 'Testing (Cypress)']
     },
     {
       title: 'Back-End',
       icon: <Database size={40} />,
       color: 'from-[#72EDF2] to-[#00b4d8]',
-      techs: ['Node.js', 'Express', 'MongoDB', 'MySQL', 'Firebase', 'Java']
+      techs: ['Node.js', 'Express', 'Java', 'Python', 'MySQL', 'PostgreSQL', 'MongoDB', 'Oracle', 'SQL Server', 'Firebase', 'API Web Services']
     },
     {
-      title: 'UI/UX Design',
+      title: 'UI/UX & Design',
       icon: <Palette size={40} />,
       color: 'from-purple-500 to-pink-500',
-      techs: ['Figma', 'Design Systems', 'Responsive Design', 'User Research']
+      techs: ['Figma', 'Adobe Photoshop', 'Adobe Illustrator', 'CorelDraw', 'Blender', 'Godot Engine', 'Design Systems', 'Responsive Design', 'User Research']
     },
     {
       title: 'Tools & DevOps',
       icon: <Terminal size={40} />,
       color: 'from-green-500 to-emerald-500',
-      techs: ['Git', 'VSCode', 'Docker', 'Linux', 'Vite', 'Postman', 'Cypress']
+      techs: ['Git', 'VSCode', 'Docker', 'Linux', 'Windows', 'Vite', 'Postman', 'Cypress', 'Excel', 'MS Project', 'SAP ERP']
     }
   ];
 

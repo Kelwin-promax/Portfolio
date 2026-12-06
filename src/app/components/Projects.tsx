@@ -40,8 +40,7 @@ export default function Projects() {
       status: 'Em Desenvolvimento',
       featured: false,
       color: 'from-orange-500 to-amber-500',
-      live: 'https://escort-in-road-ojbu.vercel.app/',
-      github: 'https://github.com/Kelwin-promax/EscortInRoad.git'
+      live: 'https://frontend-web-escort.vercel.app/'
     },
     {
       title: 'Ecommerce Alta Performance',
@@ -62,6 +61,33 @@ export default function Projects() {
       color: 'from-red-500 to-rose-600',
       live: 'https://site-for-manual-workers.vercel.app/',
       github: 'https://github.com/Kelwin-promax/Site-for-manual-workers.git'
+    },
+    {
+      title: 'MyArena',
+      description: 'Jogo multiplayer em arena hexagonal, com salas, personalização do seu guerreiro (Robox), loja de bazucas e habilidades e câmera em 3ª pessoa ou isométrica.',
+      tech: ['Jogo Multiplayer', 'Arena Hexagonal', 'Jogo 3D'],
+      status: 'Completo',
+      featured: false,
+      color: 'from-cyan-500 to-blue-600',
+      live: 'https://arenadokelwin.vercel.app/'
+    },
+    {
+      title: 'Overdrive Rivals',
+      description: 'Jogo de corrida de carros com partidas online entre jogadores.',
+      tech: ['Jogo Multiplayer', 'Corrida'],
+      status: 'Completo',
+      featured: false,
+      color: 'from-fuchsia-500 to-red-600',
+      live: 'https://kelwin-carros.vercel.app/'
+    },
+    {
+      title: 'Rashiro',
+      description: 'Projeto web publicado na Vercel.',
+      tech: ['Web'],
+      status: 'Completo',
+      featured: false,
+      color: 'from-sky-500 to-indigo-500',
+      live: 'https://rashiro.vercel.app/'
     }
   ];
 
@@ -274,6 +300,7 @@ export default function Projects() {
                         Ver Projeto
                       </a>
 
+                      {project.github && (
                       <motion.a
                         href={project.github}
                         target="_blank"
@@ -284,6 +311,7 @@ export default function Projects() {
                         <Github size={20} />
                         Código
                       </motion.a>
+                      )}
                     </div>
                   </div>
 
@@ -385,6 +413,7 @@ export default function Projects() {
                         Ver Projeto
                       </a>
 
+                      {project.github && (
                       <motion.a
                         href={project.github}
                         target="_blank"
@@ -395,6 +424,7 @@ export default function Projects() {
                         <Github size={20} />
                         Código
                       </motion.a>
+                      )}
                     </div>
                   </div>
                 </div>

@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Mail, Linkedin, Github, Heart, Sparkles, MapPin, Send } from 'lucide-react';
+import { Mail, Linkedin, Github, Heart, Sparkles, MapPin, Send, Phone } from 'lucide-react';
 
 export default function Contact() {
   const socialLinks = [
@@ -23,6 +23,13 @@ export default function Contact() {
       url: 'mailto:kelwingilfernandes18@gmail.com',
       color: 'from-amber-500 to-yellow-500',
       username: 'kelwingilfernandes18@gmail.com'
+    },
+    {
+      name: 'Telefone',
+      icon: <Phone size={32} />,
+      url: 'tel:+5511958207597',
+      color: 'from-green-500 to-emerald-600',
+      username: '(11) 95820-7597'
     }
   ];
 
@@ -388,7 +395,7 @@ export default function Contact() {
               className="flex items-center gap-4 bg-gradient-to-r from-[#1a1f3a] to-[#0a0e27] px-8 py-5 border-2 border-[#72EDF2]/30 rounded-full"
             >
               <MapPin className="text-[#72EDF2]" size={28} />
-              <span className="text-white/80 font-bold text-lg">Brasil 🇧🇷</span>
+              <span className="text-white/80 font-bold text-lg">São Paulo - SP, Brasil 🇧🇷</span>
             </motion.div>
           </motion.div>
 

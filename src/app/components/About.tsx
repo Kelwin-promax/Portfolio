@@ -198,7 +198,8 @@ export default function About() {
                   {[
                     { label: 'Atual foco', text: 'Aperfeiçoando projeto Ecommerce-Alta-performance 🛸' },
                     { label: 'Educação', text: 'Evoluindo constantemente através de prática e café ☕' },
-                    { label: 'Disponível para', text: 'Projetos Freelance e colaborações Open Source' },
+                    { label: 'Disponível para', text: 'Vaga CLT (período integral) como Desenvolvedor, Projetos Freelance e colaborações Open Source' },
+                    { label: 'Mobilidade', text: 'Disponível para viajar e mudar de residência' },
                     { label: 'Curiosidade', text: 'Acredito que código é como piano, só toca quem sabe (Eu 😎)' }
                   ].map((item, i) => (
                     <motion.div
@@ -382,7 +383,8 @@ export default function About() {
         {/* Botão para visualizar o CV */}
         <div className="mt-8 flex justify-center">
           <a
-            href="https://drive.google.com/file/d/14kWjMccsjRZ5v-L4atMDw7BYYZqWDloy/view?usp=sharing"
+            href="/Curriculo_Kelwin_Gil_Fernandes.pdf"
+            download="Curriculo_Kelwin_Gil_Fernandes.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block px-8 py-4 font-black rounded-full bg-gradient-to-r from-[#00b4d8] to-[#72EDF2] text-white shadow-lg hover:scale-105 hover:shadow-xl transition-all"

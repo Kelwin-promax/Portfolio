@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Menu, X } from 'lucide-react';
 import Hero from './components/Hero';
 import About from './components/About';
+import Experience from './components/Experience';
 import TechStack from './components/TechStack';
 import Projects from './components/Projects';
 import Goals from './components/Goals';
@@ -189,6 +190,11 @@ export default function App() {
       {/* About Section */}
       <section id="about">
         <About />
+      </section>
+
+      {/* Experience Section */}
+      <section id="experience">
+        <Experience />
       </section>
 
       {/* Tech Stack Section */}
