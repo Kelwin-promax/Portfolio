@@ -81,6 +81,15 @@ export default function Projects() {
       live: 'https://kelwin-carros.vercel.app/'
     },
     {
+      title: 'Punhos da Metrópole',
+      description: 'Jogo de luta 3D em estilo anime: treine, suba de nível e enfrente rivais numa cidade destrutível, com agarrões, arremessos e objetos como arma. Jogável no navegador do computador.',
+      tech: ['Godot', 'GDScript', 'Blender', 'Jogo 3D'],
+      status: 'Em Desenvolvimento',
+      featured: false,
+      color: 'from-orange-500 to-rose-600',
+      live: '/luta-na-cidade/index.html'
+    },
+    {
       title: 'Rashiro',
       description: 'Projeto web publicado na Vercel.',
       tech: ['Web'],
